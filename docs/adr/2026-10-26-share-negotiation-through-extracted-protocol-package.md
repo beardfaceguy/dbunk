@@ -1,6 +1,6 @@
 # rubber_ducky's v1.3 models and lifecycle move into a standalone protocol package, and dbunk's engine depends on it and enforces v1.3 by projection
 
-Status: Proposed
+Status: Accepted
 Date: 2026-10-26
 Deciders: Patrick Clawson
 Consulted:
