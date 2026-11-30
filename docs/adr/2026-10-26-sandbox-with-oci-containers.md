@@ -1,6 +1,6 @@
 # dbunk runs Daimonos and compute in separate OCI containers through the Docker or Podman CLI, with no network, read-only evidence mounts and resource limits
 
-Status: Proposed
+Status: Accepted
 Date: 2026-10-26
 Deciders: Patrick Clawson
 Consulted:
