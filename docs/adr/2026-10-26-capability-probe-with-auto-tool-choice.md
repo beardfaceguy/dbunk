@@ -1,6 +1,6 @@
 # dbunk's capability probe and reviewer calls use automatic tool choice and the review's own tools, never a forced tool call
 
-Status: Proposed
+Status: Accepted
 Date: 2026-10-26
 Deciders: Patrick Clawson
 Consulted:
