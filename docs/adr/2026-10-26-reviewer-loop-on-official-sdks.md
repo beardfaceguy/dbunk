@@ -1,6 +1,6 @@
 # dbunk's reviewer loop is plain Python on the official OpenAI and Anthropic SDKs and the MCP Python client, with no agent framework
 
-Status: Proposed
+Status: Accepted
 Date: 2026-10-26
 Deciders: Patrick Clawson
 Consulted:
